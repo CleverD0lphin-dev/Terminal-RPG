@@ -1,5 +1,6 @@
 using System;
 using System.Threading;
+using System.Collections.Generic;
 
 class MainMenu {
   static void Main() {
@@ -11,6 +12,7 @@ class MainMenu {
     {
         Console.Clear();
         Console.WriteLine("=====Terminal RPG=====");
+        Console.WriteLine("");
 
         for (int i = 0; i < options.Length; i++)
         {
@@ -37,6 +39,54 @@ class MainMenu {
                     Console.WriteLine("Game is Loading. Press the Enter key to stop loading!");
                     
                     Thread.Sleep(1000);
+
+                    Console.Clear();
+
+                    Console.WriteLine("Game has Loaded");
+
+                    Thread.Sleep(500);
+
+                    Console.Clear();
+
+                    Thread.Sleep(4000);
+
+
+                    List<string> dialogue = new List<string>()
+                    {
+                        @"???:
+                        
+...........?",
+                        @"???: 
+                        
+Hello there!",
+                        @"???: 
+                        
+I have been waiting for you.",
+                        @"???: 
+                        
+Welcome to the world of Samuka!"    
+                    };
+
+                    foreach (string line in dialogue)
+                    {
+                        Console.Write(line);
+                        Console.ForegroundColor = ConsoleColor.DarkGray;
+                        Thread.Sleep(1000);
+                        Console.WriteLine("  ->");
+                        Console.ResetColor();
+
+
+                        while (true)
+                        {
+                            var keyInfo = Console.ReadKey(true);
+                            if (keyInfo.Key == ConsoleKey.Enter)
+                            {
+                                break;
+                            }
+                        }
+
+                        Console.Clear();
+                    }
                     
                     if (Console.KeyAvailable)
                     {
