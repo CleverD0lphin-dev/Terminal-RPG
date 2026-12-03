@@ -64,7 +64,25 @@ Hello there!",
 I have been waiting for you.",
                         @"???: 
                         
-Welcome to the world of Samuka!"    
+Welcome to the world of Porun!",
+                        @"???
+                        
+Right now you are located in the Skuma Hospital.",
+                        @"???
+                        
+The capital city of Qvasif",
+                        @"???
+                        
+Oh yeah. You might be asking yourself.",
+                        @"???
+                        
+What has happened to you? Where are you?",
+                        @"???
+                        
+You are in the coma. You colided with one of the monsters here.",
+                        @"???
+                        
+Well, it is time for you to wake up."
                     };
 
                     foreach (string line in dialogue)
@@ -84,6 +102,7 @@ Welcome to the world of Samuka!"
                                 break;
                             }
                         }
+
 
                         Console.Clear();
                     }
